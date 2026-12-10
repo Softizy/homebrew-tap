@@ -1,14 +1,14 @@
 cask "tamag0" do
-  version "1.101.0"
+  version "1.111.0"
 
   on_arm do
     url "https://github.com/Softizy/tamag0-releases/releases/download/v#{version}/Tamag0-arm64.dmg"
-    sha256 "f746c0bf8ac64c8ac636407c2c5afa99575fb851be73b5517fe3688e5c267088"
+    sha256 "2628ac9d83445f2fb0ff8b629f2eb928c2bcbb451c23e403c835918f4a04a355"
   end
 
   on_intel do
     url "https://github.com/Softizy/tamag0-releases/releases/download/v#{version}/Tamag0-x64.dmg"
-    sha256 "195b793891bb0dc70ff4f00b951349e6e33529f9b619bd15905499ade5ef2aac"
+    sha256 "8f641d7265ef2c27799c4de81ee94592de5b3b9605408edc7cf0ba0ad269de59"
   end
 
   name "Tamag0"
